@@ -1,0 +1,3 @@
+El roadmap que se tiene a futuro para **Cheffy** es: 
+* Crear una aplicación para que usuarios y chefs afiliados, ademas de la publicidad que ya cuentan en las redes sociales, podrán anunciarse dentro de la app, para que la gente pueda encontrar chefs de la localidad y solicitar sus servicios.
+* Un chat entre los chefs y los usuarios para que puedan comunicarse desde la app y así, tener mayor control de sus clientes y mejorar su servicio de atención.
