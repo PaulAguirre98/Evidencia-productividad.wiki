@@ -1,3 +1,5 @@
+Instalar Node y NPM https://nodejs.org/es/download/
+
 Dependencias del proyecto:
 * "@vue/cli-plugin-babel": "~4.5.0",
 * "@vue/cli-plugin-eslint": "~4.5.0",
