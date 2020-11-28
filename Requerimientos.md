@@ -15,4 +15,4 @@ Dependencias del proyecto:
 * "vue-particles": "^1.0.9",
 * "vue-template-compiler": "^2.6.11"
 
-** Estos paquetes mencionados ya se encuentran en el archivo package.json y no es necesario instalarlos uno por uno manualmente, si no que al correr `npm install` se instalara la versión solicitada**
+**Estos paquetes mencionados ya se encuentran en el archivo package.json y no es necesario instalarlos uno por uno manualmente, si no que al correr `npm install` se instalara la versión solicitada**
